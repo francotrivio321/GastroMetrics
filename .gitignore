@@ -1,0 +1,21 @@
+# Dependencias y builds
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Variables de entorno (NUNCA subir .env con credenciales)
+.env
+**/.env
+.env.local
+**/.env.local
+.env.*.local
+**/.env.*.local
+!.env.example
+!**/.env.example
+
+# Archivos del sistema y logs
+.DS_Store
+*.log
+npm-debug.log*
+pnpm-debug.log*
